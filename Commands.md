@@ -1,10 +1,3 @@
-Syntax | Explanation
------- | -----------
-\<\> | Required argument
-\[\] | Optional argument
-argument\|argument | Choice between specific arguments
-
-
 # Commands
 Command | Description | Permission
 ------- | ----------- | ----------
@@ -39,3 +32,11 @@ Command | Description | Permission
 /faction setrank \<player\> grunt\|lieutenant\|sergeant | Set the rank of a member of your faction | demfactions.faction.manage
 /faction setowner \<player\> | Hand over ownership of your faction to another member | demfactions.faction.manage
 /faction disband | Permanently disband your faction | demfactions.faction.manage
+
+## Syntax
+
+Syntax | Explanation
+------ | -----------
+\<\> | Required argument
+\[\] | Optional argument
+argument\|argument | Choice between specific arguments
