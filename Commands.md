@@ -1,1 +1,1 @@
-PLACEHOLDER
+Command | Description | Permission
