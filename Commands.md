@@ -1,5 +1,5 @@
 # Commands
-Command | Description | Permission
+Command | Description | Permission Node
 ------- | ----------- | ----------
 /faction help \[page\] | View a list and description of all the commands | demfactions.faction.info
 /faction list \[page\] | View a list all of the factions on the server | demfactions.faction.info
@@ -33,7 +33,7 @@ Command | Description | Permission
 /faction setowner \<player\> | Hand over ownership of your faction to another member | demfactions.faction.manage
 /faction disband | Permanently disband your faction | demfactions.faction.manage
 
-## Syntax
+## Syntax Meaning
 
 Syntax | Explanation
 ------ | -----------
