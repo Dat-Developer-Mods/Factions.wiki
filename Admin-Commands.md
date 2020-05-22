@@ -6,8 +6,8 @@ Command | Description | Permission Node
 /factionadmin home | Instantly teleport to your faction home, ignoring cooldowns | demfactions.admin
 /factionadmin claim \<faction\> | Forcefully claim a chunk for the given faction, or your faction if no faction is given | demfactions.admin
 /factionadmin ally \<faction 1\> \<faction 2\> | Forcefully create an alliance between 2 factions | demfactions.admin
-/factionadmin enemy \<faction1\> \<faction 2\> | Forcefully make 2 factions enemies | demfactions.admin
-/factionadmin neutral \<faction 1\> \<faction 2\> | Forcefully make 2 factions neutral | demfactions.admin
+/factionadmin enemy \<faction1\> \<faction 2\> | Forcefully make a pair of factions enemies | demfactions.admin
+/factionadmin neutral \<faction 1\> \<faction 2\> | Forcefully make a pair of factions neutral | demfactions.admin
 /factionadmin kick \<player\> | Remove a given member from the given faction | demfactions.admin
 /factionadmin invite \<player\> \<faction\> | Invites a player to the given faction | demfactions.admin
 /factionadmin uninvite \<player\> \<faction\> | Remove an invite to a given player from a given faction | demfactions.admin
