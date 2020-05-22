@@ -1,4 +1,4 @@
-# Commands
+# Admin Commands
 Command | Description | Permission Node
 ------- | ----------- | ----------
 /factionadmin help \[page\] | View a list and description of all the admin  commands | demfactions.admin
