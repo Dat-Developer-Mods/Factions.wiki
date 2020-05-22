@@ -2,7 +2,7 @@ Syntax | Explanation
 ------ | -----------
 \<\> | Required argument
 \[\] | Optional argument
-argument\|argument | choice between specific arguments
+argument\|argument | Choice between specific arguments
 
 
 Command | Description | Permission
@@ -20,4 +20,4 @@ Command | Description | Permission
 /faction home | Teleport to your faction home | demfactions.faction.default
 /faction members | Shows all the faction members sorted into their ranks | demfactions.faction.default
 /faction motd | View your faction's message of the day | demfactions.faction.default
-/faction chat normal|faction|ally | Switch your chat so only members of your faction or allies can see your chat messages | demfactions.faction.default
+/faction chat normal\|faction\|ally | Switch your chat so only members of your faction or allies can see your chat messages | demfactions.faction.default
