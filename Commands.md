@@ -5,7 +5,7 @@ Syntax | Explanation
 argument\|argument | Choice between specific arguments
 
 
-#Commands
+# Commands
 Command | Description | Permission
 ------- | ----------- | ----------
 /faction help \[page\] | View a list and description of all the commands | demfactions.faction.info
