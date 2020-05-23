@@ -27,7 +27,7 @@ Command | Description | Permission Node
 /faction setmotd \<motd\> | Set your faction's message of the day | demfactions.faction.manage
 /faction sethome | Set the home location for your faction | demfactions.faction.manage
 /faction desc \<description\> | Set the description of your faction | demfactions.faction.manage
-/faction flag set\|remove \<flag|> | Set or remove faction flags | demfactions.faction.manage
+/faction flag set\|remove [\<flag\>](https://github.com/jtljac/Factions/wiki/Flags) | Set or remove faction flags | demfactions.faction.manage
 /faction promote \<player\> | Promote a member of your faction to a higher rank | demfactions.faction.manage
 /faction demote \<player\> | Demote a member of your faction to a lower rank | demfactions.faction.manage
 /faction setrank \<player\> grunt\|lieutenant\|sergeant | Set the rank of a member of your faction | demfactions.faction.manage
