@@ -1,1 +1,22 @@
-PLACEHOLDER
+# Flags
+Flag | Description
+---- | -----------
+open | The faction doesn't require any invites
+friendlyfire | The faction doesn't prevent the members from killing each other
+
+# Admin Flags
+Flag | Description
+---- | -----------
+nopowerloss | You don't lose power when you die in this zone
+permanent | The faction cannot be deleted
+silent | The faction isn't mentioned when you cross its border
+strongborders | The faction's land cannot be claimed
+infinitepower | The faction has unlimited power
+unlimitedland | The faction has no limit to the amount of land it can have
+unrelateable | The faction cannot have relations
+uncharted | The faction does not show up on a map
+default | The faction is one of the default factions
+nodamage | You cannot take damage on this faction's land
+noexplode | Blocks in this land can't explode
+nobuild | Players can't break of place blocks in this region
+bonuspower | You lose/gain more power when you die/kill on this faction's land
