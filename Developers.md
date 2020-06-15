@@ -34,4 +34,4 @@ All of factions is dealt with by the faction manager, you can access this with
 ```
 FactionManager.getInstance()
 ```
-which gives you access to all of the factions system
+which gives you access to all of the factions system, details about what you can do with this are [here](https://jtljac.github.io/Factions/com/demmodders/factions/faction/FactionManager.html)
