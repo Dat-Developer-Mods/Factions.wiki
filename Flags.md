@@ -1,4 +1,8 @@
-# Flags
+Flags can be used to add rules to factions and their land, for example: you can enable friendly fire so members of your faction can damage eachother.
+
+Some flags are available to players, however most are for admins to use with default factions
+
+# Player Flags
 Flag | Description
 ---- | -----------
 open | The faction doesn't require any invites
