@@ -31,6 +31,7 @@ InFactionEvent.ChunkEvent.FactionUnClaimEvent | Fired when a faction releases th
 
 # Faction Manager
 All of factions is dealt with by the faction manager, you can access this with
-```FactionManager.getInstance()
+```
+FactionManager.getInstance()
 ```
 which gives you access to all of the factions system
