@@ -3,8 +3,9 @@ Factions has been made fairly transparent for developers to allow them to get da
 # Adding factions to your project
 ## Method one
 You can download the latest release, stick that in a directory in your project (E.G. "{Project}/libs"), then in your build.gradle tell it to compile the files in that directory by adding the following into the dependencies section of the build.gradle (replace 'libs' with whatever subdirectory you put the jar in):
-
+```
 compile fileTree(dir: 'libs', include: ['*.jar'])
+```
 
 ## Method two
 You can add the curse maven repository to your project, and fetch Factions from there
@@ -30,6 +31,6 @@ InFactionEvent.ChunkEvent.FactionUnClaimEvent | Fired when a faction releases th
 
 # Faction Manager
 All of factions is dealt with by the faction manager, you can access this with
-```FactionManager.getInstance()```
-
+```FactionManager.getInstance()
+```
 which gives you access to all of the factions system
