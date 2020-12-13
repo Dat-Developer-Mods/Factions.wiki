@@ -21,6 +21,6 @@ unrelateable | The faction cannot have relations
 uncharted | The faction does not show up on a map
 default | The faction is one of the default factions
 nodamage | You cannot take damage on this faction's land
-noexplode | Blocks in this land can't explode
+noexplode | Blocks in this land can't explode (not implemented) (Also doesn't work at all with ICBM Classic explosives)
 nobuild | Players can't break of place blocks in this region
 bonuspower | You lose/gain more power when you die/kill on this faction's land
