@@ -21,8 +21,8 @@ Command | Description | Permission Node
 /faction claim auto | Toggle automatically claiming chunks for your faction as you enter new chunks | demfactions.faction.manage
 /faction claim square <radius> | Claim a group of chunks in a square radius around you | demfactions.faction.manage
 /faction unclaim one | Remove your faction's claim on a chunk | demfactions.faction.manage
-/faction unclaim all | Remote your faction's claim on all your claimed chunks | demfactions.faction.manage
 /faction unclaim square <radius> | Remove your faction's claim on a group of chunks in a square radius around you | demfactions.faction.manage
+/faction unclaim all | Remote your faction's claim on all your claimed chunks | demfactions.faction.manage
 /faction ally \<faction\> | Make a given faction an ally of your faction | demfactions.faction.manage
 /faction enemy \<faction\> | Make a given faction an enemy of your faction | demfactions.faction.manage
 /faction neutral \<faction\> | Make your relationship with a given faction neutral | demfactions.faction.manage
