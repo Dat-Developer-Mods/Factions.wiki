@@ -5,6 +5,7 @@ Command | Description | Permission Node
 /faction help \[page\] | View a list and description of all the commands | demfactions.faction.info
 /faction list \[page\] | View a list all of the factions on the server | demfactions.faction.info
 /faction info \[faction\] | View info on a given faction | demfactions.faction.info
+/faction pinfo \[player\] | View the power and max power held by a player | demfactions.faction.info
 /faction rank \[player\] | Shows the faction rank of the given player | demfactions.faction.info
 /faction map | View a map of the factions claim to land around you | demfactions.faction.map
 /faction invites | View a list of all the invites you've received from factions | demfactions.faction.default
@@ -16,8 +17,12 @@ Command | Description | Permission Node
 /faction members | Shows all the faction members sorted into their ranks | demfactions.faction.default
 /faction motd | View your faction's message of the day | demfactions.faction.default
 /faction chat normal\|faction\|ally | Change who can see messeges you enter into chat | demfactions.faction.default
-/faction claim | Claim a chunk for your faction | demfactions.faction.manage
-/faction unclaim | Remove your faction's claim on a chunk | demfactions.faction.manage
+/faction claim one | Claim a chunk for your faction | demfactions.faction.manage
+/faction claim auto | Toggle automatically claiming chunks for your faction as you enter new chunks | demfactions.faction.manage
+/faction claim square <radius> | Claim a group of chunks in a square radius around you | demfactions.faction.manage
+/faction unclaim one | Remove your faction's claim on a chunk | demfactions.faction.manage
+/faction unclaim all | Remote your faction's claim on all your claimed chunks | demfactions.faction.manage
+/faction unclaim square <radius> | Remove your faction's claim on a group of chunks in a square radius around you | demfactions.faction.manage
 /faction ally \<faction\> | Make a given faction an ally of your faction | demfactions.faction.manage
 /faction enemy \<faction\> | Make a given faction an enemy of your faction | demfactions.faction.manage
 /faction neutral \<faction\> | Make your relationship with a given faction neutral | demfactions.faction.manage
@@ -32,6 +37,7 @@ Command | Description | Permission Node
 /faction demote \<player\> | Demote a member of your faction to a lower rank | demfactions.faction.manage
 /faction setrank \<player\> grunt\|lieutenant\|sergeant | Set the rank of a member of your faction | demfactions.faction.manage
 /faction setowner \<player\> | Hand over ownership of your faction to another member | demfactions.faction.manage
+/faction rename \<name\> | Change your faction name | demfactions.faction.manage
 /faction disband | Permanently disband your faction | demfactions.faction.manage
 
 # Admin Commands
@@ -41,6 +47,7 @@ Command | Description | Permission Node
 /factionadmin setfaction \<player\> \<faction\> | Forcefully set a player to be a member of the given faction, ignoring size limits | demfactions.admin
 /factionadmin home | Instantly teleport to your faction home, ignoring cooldowns | demfactions.admin
 /factionadmin claim \<faction\> | Forcefully claim a chunk for the given faction, or your faction if no faction is given | demfactions.admin
+/factionadmin unclaim | Forcefully unclaim the chunk you're standing on from any faction | demfactions.admin
 /factionadmin ally \<faction 1\> \<faction 2\> | Forcefully create an alliance between 2 factions | demfactions.admin
 /factionadmin enemy \<faction1\> \<faction 2\> | Forcefully make a pair of factions enemies | demfactions.admin
 /factionadmin neutral \<faction 1\> \<faction 2\> | Forcefully make a pair of factions neutral | demfactions.admin
